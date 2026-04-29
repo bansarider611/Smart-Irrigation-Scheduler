@@ -1,0 +1,25 @@
+# Build output
+build/
+*.class
+
+# Runtime/local data
+db.properties
+irrigation_log.txt
+
+# Local dependency downloads
+lib/*
+!lib/.gitkeep
+
+# Old root-level source copies kept only because OneDrive may block moving them
+/*.java
+/dashboard.css
+
+# Temporary test files
+CheckMysqlDriver.*
+
+# IDE/OS files
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+.DS_Store
